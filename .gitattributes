@@ -1,0 +1,5 @@
+*.csv text eol=lf
+*.wav binary
+*.mp4 binary
+*.ttf binary
+*.jpg binary
