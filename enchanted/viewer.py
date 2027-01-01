@@ -37,7 +37,7 @@ s.onchange=()=>go(shots[s.value][0]);slider.oninput=()=>go(+slider.value);
 el('prev').onclick=()=>go(frame()-1);el('next').onclick=()=>go(frame()+1);el('grip').onclick=()=>go(125);
 el('slow').onclick=()=>{v.playbackRate=v.playbackRate===1?.5:1;el('slow').textContent=v.playbackRate===1?'½ speed':'Full speed'};
 document.onkeydown=e=>{if(['ArrowRight','ArrowLeft'].includes(e.key)&&!['SELECT','INPUT','VIDEO'].includes(e.target.tagName)){e.preventDefault();go(frame()+(e.key==='ArrowRight'?1:-1))}};
-v.ontimeupdate=show;v.onseeked=show;show()
+if(location.protocol==='http:'||location.protocol==='https:'){fetch('study.mp4').then(r=>r.blob()).then(blob=>{v.src=URL.createObjectURL(blob)})};v.ontimeupdate=show;v.onseeked=show;show()
 </script>"""
 Path("WATCH.html").write_text(
     doc.replace("SHOTS", json.dumps(shots))
