@@ -1,4 +1,13 @@
 # Astra-ai-video
+## [Enchanted Edition · 1080p and Gemini workshop](enchanted/START.md)
+
+[Download the film and complete training ZIP](https://github.com/RANGER0900-github/Astra-ai-video/releases/tag/enchanted-v1) · [40-shot visual guide](enchanted/guide/ATLAS.md) · [Gemini prompt](enchanted/PROMPT.txt)
+
+![Enchanted Edition](enchanted/guide/cover.jpg)
+
+The revised edition includes the crown handoff, new courtyard, voice and effects. The files below document the earlier 720p cuts.
+
+## Original editions
 
 **The Bell of North Tower** follows a guard who recognizes a gift around the neck of the dragon he has been ordered to shoot. This repository contains the film, its procedural 3D engine, the performances, and the production record.
 

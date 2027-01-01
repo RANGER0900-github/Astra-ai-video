@@ -1,0 +1,22 @@
+line,script,old_s,cut_s,target_voice_s,take,in_s,out_s,atempo,slot_s
+1,"The night I killed the last dragon, the king gave me his crown.",0,0,0.33,take0,0.32,4.67,1,5.32
+2,"By sunrise, there wasn't a soul left to rule.",5.5,5.32,5.51,take0,5.66,8.63,1,3.91
+3,It began with a girl in a red cloak.,10,9.23,9.42,take0,9.75,11.91,1,3.05
+4,"She came to the north tower every evening, barefoot in the snow.",13.7,12.28,12.44,take0,12.71,16.25,1,4.46
+5,I was the only guard who never asked her name.,19,16.74,16.95,take0,17.17,19.76,1,3.76
+6,"One night, she brought me a little golden bell.",23.5,20.5,20.69,take0,20.79,23.22,1,3.53
+7,"Ring it, she said, if you ever need me.",28,24.03,24.28,take0,24.06,26.38,1,3.7
+8,Then the sky caught fire.,32.5,27.73,27.89,read7,0.54,2.37,1,2.3
+9,A dragon came down through the clouds.,35,30.03,30.23,read7,2.79,5.35,1,2.94
+10,And the king gave me one order.,38.5,32.97,33.16,read7,5.79,7.59,1,2.86
+11,Shoot.,42,35.83,36.1,read7,8.01,8.7,1,1.7
+12,I drew my bow.,44,37.53,37.78,read7,9.21,10.18,1,2.14
+13,Then I saw it.,46.5,39.67,39.91,read7,10.7,11.6,1,1.83
+14,"A little golden bell, hanging from its neck.",49,41.5,41.75,read7,12.01,15.01,1,3.97
+15,So I turned.,54,45.47,45.7,read7,15.5,16.48,1,2.0
+16,And put my arrow through the king's shadow.,56.5,47.47,47.69,read7,16.87,19.37,1,3.66
+17,The crown hit the stones.,61,51.13,51.34,read7,19.7,21.7,1,2.44
+18,And every last person in that castle...,64,53.57,53.81,read7,21.86,24.79,1,3.53
+19,spread their wings.,68.5,57.1,57.32,read7,25.01,26.3,1,2.83
+20,All except me.,72,59.93,60.16,read7,26.59,27.9,1,2.37
+21,Then I felt something tear through my armour.,75,62.3,62.46,read7,28.37,30.95,1,4.7
